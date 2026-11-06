@@ -28,7 +28,7 @@ function login(){
 
         localStorage.setItem("loggedInUser", existe.name);
         setTimeout(()=>{
-            window.location.href = "../inicio.html";
+            window.location.href = "inicio.html";
         },1200);//milisegundos
 
     }else{
