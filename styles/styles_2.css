@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-bg-1: #ffff;
+    --color-bg-2: #a6c6c8;
+    --color-txt-1: black;
+    --color-txt-2: #1e3233;
+    --acento-claro: #85d2d8;
+    --acento-medio: #4e9ea4;
+    --acento-oscuro: #224e52;
+    --border-radius-pequ: 10px;
+    --border-radius-grnd: 20px;
+    --shadow-claro: 0 7px 12px var(--acento-claro);
+    --shadow-oscuro: 0 7px 12px var(--acento-oscuro);
+
+}
+
