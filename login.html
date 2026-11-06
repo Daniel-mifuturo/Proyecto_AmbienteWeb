@@ -6,25 +6,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="styles/styles_2.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
-<body id="login-body">
+<body id="login" class="font-raleway">
     <header></header>
-    <main>
-        <section id="login-section">
+    <main class="login-main">
+        <section class="login-section">
             <form action="" id="login-form">
-                <h1>Login</h1>
+                <h2>Login</h2>
                 <div class="input-box">
                     <label for="login-userid">
                         Usuario:
                     </label>
-                    <input id="login-userid" type="text" placeholder="Nombre de usuario o email" />
+                    <input id="login-userid" type="text" placeholder="Usuario o Email (admin)" />
                 </div>
                 <div class="input-box">
                     <label for="login-password">
                         Contraseña:
                     </label>
-                    <input id="login-password" name="password" type="password" />
+                    <input id="login-password" name="password" type="password" placeholder="admin123"/>
                 </div>
 
                 <div class="message" id="login-message"></div>

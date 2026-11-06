@@ -13,25 +13,28 @@ function login(){
     const userid = document.getElementById('login-userid').value.trim().toLowerCase();
     const password = document.getElementById('login-password').value;
 
+    div_message.replaceChildren();
+
     const existe = users.find((id) => 
         id.name.toLowerCase() === userid ||
-        id.email.toLocaleLowerCase() === userid
+        id.email.toLowerCase() === userid
     );
     
     if(existe && existe.password === password){
-        let style = "message-success";
         let message = "Login Exitoso!";
         div_message.innerHTML = `
-            <p class="${style}">${message}</p>
+            <p class="message-success">${message}</p>
         `;
 
         localStorage.setItem("loggedInUser", existe.name);
-        window.location.href = "../index.html";
+        setTimeout(()=>{
+            window.location.href = "../index.html";
+        },1200);//milisegundos
+
     }else{
-        let style = "message-fail";
         let message = "Credenciales Incorrectas!";
         div_message.innerHTML = `
-            <p class="${style}">${message}</p>
+            <p class="message-fail">${message}</p>
         `;
     };
 };
