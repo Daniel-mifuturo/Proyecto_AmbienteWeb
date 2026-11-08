@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-bg-1: #f0f1e9;
+    --color-bg-2: #a6c6c8;
+    --color-bg-success: #91ff91;
+    --color-bg-fail: #ff8383;
+    --color-txt-1: black;
+    --color-txt-2: #1e3233;
+    --color-txt-success: #054b05;
+    --color-txt-fail: #710707;
+    --acento-claro: #85d2d8;
+    --acento-medio: #37767b;
+    --acento-oscuro: #173b3e;
+    --border-radius-pequ: 5px;
+    --border-radius-mid: 10px;
+    --border-radius-grnd: 20px;
+    --shadow-claro: 0 7px 12px var(--acento-claro);
+    --shadow-oscuro: 0 7px 12px var(--acento-oscuro);
+    --transition-standard:
+        border-shadow .2s ease,
+        border-color .2s ease,
+        transform .2s ease;
+}
+
+
+.font-raleway {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--color-bg-1);
+    color: var(--color-txt-1);
+}
+
+/* 
+---------- LOGIN ----------
+*/
+
+.login-main {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: clamp(1rem, 4vw, 3rem);
+    background: linear-gradient(135deg,
+            var(--color-bg-1),
+            var(--color-bg-2));
+}
+
+.login-section {
+    width: min(100%, 26rem);
+}
+
+#login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    padding: clamp(1.25rem, 5vw, 2rem);
+    border: 1px solid color-mix(in srgb, var(--acento-oscuro) 15%, transparent);
+    border-radius: var(--border-radius-mid);
+    box-shadow: var(--shadow-oscuro);
+}
+
+#login-form h2 {
+    margin-bottom: .25rem;
+    color: var(--acento-oscuro);
+    font-size: clamp(1.75rem, 7vw, 2.25rem);
+    text-align: center;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+}
+
+.input-box label {
+    color: var(--color-txt-2);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.input-box input {
+    width: 100%;
+    min-height: 2rem;
+    padding: .75rem .9rem;
+    border: 1px solid color-mix(in srgb, var(--acento-oscuro) 30%, transparent);
+    border-radius: var(--border-radius-pequ);
+    outline: none;
+    background: var(white);
+    color: var(--color-txt-1);
+    font: inherit;
+    font-size: .9rem;
+    transition: var(--transition-standard);
+}
+
+.input-box input ::placeholder {
+    color: color-mix(in srgb, var(--color-txt-2) 75%, transparent);
+}
+
+.input-box input:hover {
+    border-color: var(--acento-medio);
+}
+
+.input-box input:focus-visible {
+    border-color: var(--acento-medio);
+    box-shadow: 0 0 0 5px color-mix(in srgb,
+            var(--acento-claro) 30%,
+            transparent);
+}
+
+#login-message {
+    font-size: .85rem;
+    text-align: center;
+}
+
+#login-message[hidden] {
+    display: none;
+}
+
+#login-message p {
+    margin: 0;
+    padding: .7rem;
+    border-radius: var(--border-radius-pequ);
+    font-weight: bold;
+}
+
+.message-success {
+    border: 1px solid var(--color-bg-success);
+    background-color: color-mix(in srgb, var(--color-bg-success) 25%, transparent);
+    color: var(--color-txt-success);
+}
+
+.message-fail {
+    border: 1px solid var(--color-bg-fail);
+    background-color: color-mix(in srgb, var(--color-bg-fail) 25%, transparent);
+    color: var(--color-txt-fail);
+}
+
+#login-submit {
+    min-height: 2rem;
+    border: 0;
+    border-radius: var(--border-radius-pequ);
+    background: var(--acento-oscuro);
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition-standard);
+}
+
+#login-submit:hover {
+    background: var(--acento-medio);
+    box-shadow: 0 5px 15px color-mix(in srgb, var(--acento-oscuro) 25%, transparent);
+    transform: translateY(-2px);
+}
+
+#login-submit:active {
+    transform: translateY(0) scale(0.95);
+}
+
+
+/* 
+---------- CITAS_ADMIN
+*/
+
