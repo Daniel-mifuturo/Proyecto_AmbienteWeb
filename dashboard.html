@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Clínica DLM</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body id="dashboard" class="font-raleway">
+
+    <header class="dashboard-header">
+        <div class="header-content">
+            <div>
+                <h1>Clínica DLM</h1>
+                <p>Dashboard: Centro Hospitalario</p>
+            </div>
+
+                        
+    </header>
+
+    <main class="dashboard-main">
+
+        <!-- ESTADÍSTICAS -->
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div>
+                    <p>Total de pacientes</p>
+                    <h2>128</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">📅</div>
+                <div>
+                    <p>Total de citas</p>
+                    <h2>233</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- PRÓXIMAS CITAS -->
+        <section class="appointments-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Próximas Citas</h2>
+                    <p>Resumen de las próximas consultas programadas.</p>
+                </div>
+
+                <span class="appointments-count">4 citas</span>
+            </div>
+
+            <div class="appointments-list">
+
+                <div class="appointment-card">
+                    <div class="appointment-info">
+                        <strong>Carlos López</strong>
+                        <p>Consulta general</p>
+                    </div>
+                    <div class="appointment-date">
+                        <span>8 nov</span>
+                        <strong>09:00</strong>
+                    </div>
+                </div>
+
+                <div class="appointment-card">
+                    <div class="appointment-info">
+                        <strong>María Ramírez</strong>
+                        <p>Revisión de resultados.</p>
+                    </div>
+                    <div class="appointment-date">
+                        <span>8 nov</span>
+                        <strong>11:00</strong>
+                    </div>
+                </div>
+
+                <div class="appointment-card">
+                    <div class="appointment-info">
+                        <strong>Ana Pereira</strong>
+                        <p>Cita de control.</p>
+                    </div>
+                    <div class="appointment-date">
+                        <span>8 nov</span>
+                        <strong>13:00</strong>
+                    </div>
+                </div>
+
+                <div class="appointment-card">
+                    <div class="appointment-info">
+                        <strong>Alina Vargas</strong>
+                        <p>Consulta general.</p>
+                    </div>
+                    <div class="appointment-date">
+                        <span>8 nov</span>
+                        <strong>15:00</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- NAVEGACIÓN -->
+            <div class="dashboard-actions">
+                <button href="gestion-citas.html" class="btn-principal" type="button" onclick="window.location.href='gestion-citas.html'">
+                    Gestión Citas
+                </button>
+
+                <button href="gestion_pacientes.html" class="btn-principal" type="button" onclick="window.location.href='gestion_pacientes.html'">
+                    Gestión Pacientes
+                </button>
+
+                <button href="inicio.html" class="btn-principal" type="button" onclick="window.location.href='inicio.html'">
+                Cerrar Sesión
+            </button>
+
+                
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Clínica DLM &copy; 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

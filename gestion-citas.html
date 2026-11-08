@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Citas | Clínica DLM</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body id="admin-citas" class="font-raleway">
+
+    <!-- HEADER -->
+    <header class="citas-header">
+        <div class="citas-header-content">
+            <div>
+                <h1>Clínica DLM</h1>
+                <p>Gestión de citas de pacientes</p>
+            </div>
+
+            <button href="dashboard.html" class="btn-principal" type="button" onclick="window.location.href='dashboard.html'">
+                Volver al Dashboard
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="citas-main">
+
+        <section class="citas-section">
+
+            <div class="citas-heading">
+                <div>
+                    <h2>Administración de Citas</h2>
+                    <p>Consulta y administra las citas programadas.</p>
+                </div>
+
+                <span class="citas-count">4 citas</span>
+            </div>
+
+            <!-- TABLA -->
+            <div class="citas-table-container">
+
+                <table class="citas-table">
+
+                    <thead>
+                        <tr>
+                            <th>Paciente</th>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Especialidad</th>
+                            <th>Estado</th>
+                            <th>Administrar</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Carlos López</td>
+                            <td>8 nov 2026</td>
+                            <td>09:00</td>
+                            <td>Consulta general</td>
+                            <td><span class="estado-pendiente">Pendiente</span></td>
+                            <td class="td-administrar">
+                                <button class="btn-aprobar" type="button">Aprobar</button>
+                                <button class="btn-reprogramar" type="button">Reprogramar</button>
+                                <button class="btn-cancelar" type="button">Cancelar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>María Ramírez</td>
+                            <td>8 nov 2026</td>
+                            <td>11:00</td>
+                            <td>Revisión de resultados</td>
+                            <td><span class="estado-aprobada">Aprobada</span></td>
+                            <td class="td-administrar">
+                                <button class="btn-aprobar" type="button">Aprobar</button>
+                                <button class="btn-reprogramar" type="button">Reprogramar</button>
+                                <button class="btn-cancelar" type="button">Cancelar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Ana Pereira</td>
+                            <td>8 nov 2026</td>
+                            <td>13:00</td>
+                            <td>Cita de control</td>
+                            <td><span class="estado-pendiente">Pendiente</span></td>
+                            <td class="td-administrar">
+                                <button class="btn-aprobar" type="button">Aprobar</button>
+                                <button class="btn-reprogramar" type="button">Reprogramar</button>
+                                <button class="btn-cancelar" type="button">Cancelar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Alina Vargas</td>
+                            <td>8 nov 2026</td>
+                            <td>15:00</td>
+                            <td>Consulta general</td>
+                            <td><span class="estado-pendiente">Pendiente</span></td>
+                            <td class="td-administrar">
+                                <button class="btn-aprobar" type="button">Aprobar</button>
+                                <button class="btn-reprogramar" type="button">Reprogramar</button>
+                                <button class="btn-cancelar" type="button">Cancelar</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- MODAL REPROGRAMAR -->
+        <article id="vent-reprogramar" class="modal-reprogramar" hidden>
+
+            <div class="modal-content">
+
+                <h3>Reprogramar Cita</h3>
+
+                <p>Seleccione la nueva fecha y hora de la cita.</p>
+
+                <div class="modal-input">
+                    <label for="nueva-fecha">Nueva Fecha:</label>
+                    <input id="nueva-fecha" type="date">
+                </div>
+
+                <div class="modal-input">
+                    <label for="nueva-hora">Nueva Hora:</label>
+                    <input id="nueva-hora" type="time">
+                </div>
+
+                <div class="modal-actions">
+                    <button id="guardarReprogramacion" type="button">
+                        Guardar
+                    </button>
+
+                    <button id="cancelarReprogramacion" type="button">
+                        Cancelar
+                    </button>
+                </div>
+
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Clínica DLM &copy; 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/gestion-citas.js"></script>
+
+</body>
+</html>

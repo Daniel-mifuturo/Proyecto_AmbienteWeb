@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administración de Pacientes | Clínica DLM</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body id="admin-pacientes" class="font-raleway">
+
+    <!-- HEADER -->
+    <header class="admin-header">
+        <div class="admin-header-content">
+            <div>
+                <h1>Clínica DLM</h1>
+                <p>Administración de pacientes</p>
+            </div>
+
+            <button href="dashboard.html" class="btn-principal" type="button" onclick="window.location.href='dashboard.html'">
+                Volver al Dashboard
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="admin-main">
+
+        <section class="patients-section">
+
+            <!-- ENCABEZADO -->
+            <div class="patients-heading">
+                <div>
+                    <h2>Gestión de Pacientes</h2>
+                    <p>Consulta y administra los pacientes registrados.</p>
+                </div>
+
+                <span class="patients-count">4 pacientes</span>
+            </div>
+
+            <!-- BÚSQUEDA -->
+            <div class="patient-search">
+                <label for="paciente">Buscar paciente:</label>
+
+                <input
+                    id="paciente"
+                    type="search"
+                    placeholder="Buscar por nombre o ID..."
+                >
+            </div>
+
+            <!-- TABLA -->
+            <div class="table-container">
+
+                <table class="patients-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Edad</th>
+                            <th>Teléfono</th>
+                            <th>Estado</th>
+                            <th>Administrar</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>001</td>
+                            <td>Ana Pereira</td>
+                            <td>22</td>
+                            <td>4375-4098</td>
+                            <td><span class="activo">Activo</span></td>
+                            <td>
+                                <button class="btnInCell" type="button">
+                                    Editar
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>002</td>
+                            <td>María Ramírez</td>
+                            <td>53</td>
+                            <td>2347-2893</td>
+                            <td><span class="inactivo">Inactivo</span></td>
+                            <td>
+                                <button class="btnInCell" type="button">
+                                    Editar
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>003</td>
+                            <td>Carlos López</td>
+                            <td>44</td>
+                            <td>2983-4837</td>
+                            <td><span class="activo">Activo</span></td>
+                            <td>
+                                <button class="btnInCell" type="button">
+                                    Editar
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>004</td>
+                            <td>Alina Vargas</td>
+                            <td>25</td>
+                            <td>4039-2783</td>
+                            <td><span class="activo">Activo</span></td>
+                            <td>
+                                <button class="btnInCell" type="button">
+                                    Editar
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Clínica DLM &copy; 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
